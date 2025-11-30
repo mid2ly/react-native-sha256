@@ -2,7 +2,8 @@ buildscript {
     if (project == rootProject) {
         repositories {
             google()
-            jcenter()
+            jmavenCentral()
+            maven { url "https://jitpack.io" }
         }
 
         dependencies {
@@ -54,7 +55,8 @@ repositories {
         url("$rootDir/../node_modules/react-native/android")
     }
     google()
-    jcenter()
+    mavenCentral()
+    maven { url "https://jitpack.io" }
 }
 
 dependencies {
